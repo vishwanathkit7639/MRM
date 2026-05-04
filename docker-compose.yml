@@ -1,0 +1,24 @@
+services:
+  admin:
+    build: ./mrmpg-admin
+    container_name: admin-app
+    ports:
+      - "4174:80"   # ✅ FIX
+
+  backend:
+    build: ./mrmpg-backend
+    container_name: backend-app
+    ports:
+      - "5000:5000"
+
+  member:
+    build: ./mrmpg-member
+    container_name: member-app
+    ports:
+      - "4173:80"   # ✅ FIX
+
+  user:
+    build: ./mrmpg-user
+    container_name: user-app
+    ports:
+      - "4175:80"   # ✅ FIX
